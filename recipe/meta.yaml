@@ -13,7 +13,7 @@ source:
   sha256: 4c80598ade17fbaa7798e01a25d0bf29ce109740786026a074c5c62bb3e79d23
 
 build:
-  number: 1
+  number: 2
 
 requirements:
   build:
@@ -43,7 +43,7 @@ requirements:
     - libiconv  # on Windows we seem to need the conda-forge version here (see #15)
     - pycairo
     - python
-    - ucrt  # [win]
+    - ucrt  # [win and not arm64]
 
 test:
   requires:
